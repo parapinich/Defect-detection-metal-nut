@@ -165,6 +165,8 @@ python run.py all                # Full pipeline
 
 This project uses the **MVTec Anomaly Detection Dataset — Metal Nut**.
 
+🔗 **Download**: [https://www.mvtec.com/company/research/datasets/mvtec-ad](https://www.mvtec.com/company/research/datasets/mvtec-ad)
+
 > Paul Bergmann, Michael Fauser, David Sattlegger, and Carsten Steger, *"A Comprehensive Real-World Dataset for Unsupervised Anomaly Detection"*, IEEE CVPR, 2019
 
 | Split | Class | Count |
